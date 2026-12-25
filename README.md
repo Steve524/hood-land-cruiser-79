@@ -25,6 +25,8 @@ Throw or set loose items into the bed like a van, through the open tailgate or f
 
 ## Install
 
+Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862756349) once the HOOD team approves it, or install by hand:
+
 1. Download the repository ZIP from **Code > Download ZIP** and extract it.
 2. Copy just the `land_cruiser_79` folder into HOOD's user mods directory. On Windows, paste `%APPDATA%\Godot\app_userdata\HOOD\mods` into File Explorer. Create the mods folder if needed.
 3. Check that the path ends in `mods/land_cruiser_79/mod.json`. Enable the mod in **MODS**, review the code prompt and restart HOOD.
