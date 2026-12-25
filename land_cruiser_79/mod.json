@@ -1,0 +1,12 @@
+{
+  "id": "land_cruiser_79",
+  "name": "Toyota Land Cruiser 79 | Sandy Taupe",
+  "version": "1.0.0",
+  "author": "Land Cruiser Contributors",
+  "description": "Buy a Sandy Taupe Toyota Land Cruiser 79 single cab pickup at the car dealership for $5,200. Two seats, 4WD, a long cargo bed, a 12-slot tailgate locker and a diesel stack that rolls coal. Unofficial fan mod.",
+  "entry": "main.gd",
+  "kind": "gameplay",
+  "mod_api": 1,
+  "game_version": "0.14.38",
+  "tags": ["Vehicles"]
+}
